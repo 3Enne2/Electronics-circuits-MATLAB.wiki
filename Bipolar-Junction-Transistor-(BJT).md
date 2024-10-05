@@ -1,0 +1,1 @@
+Bipolar Junction Transistor characteristics, biasing of BJT discrete and integrated circuits, frequency response of common emitter amplifiers.
