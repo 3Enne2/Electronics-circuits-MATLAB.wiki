@@ -55,6 +55,7 @@ The repository is organized into the following chapters, each covering key conce
     Applications in circuit design and analysis
 
 ### 10. Operational Amplifiers and Transistor Circuits
+    [Bipolar Junction Transistor BJT characteristics and Ebers-Moll Model](https://github.com/3Enne2/ Electronics-circuits-MATLAB.wiki.git)
     Understanding op-amps and their configurations
     Analysis of transistor circuits
     MATLAB programs for simulating amplifier circuits
